@@ -18,7 +18,7 @@ pipeline {
                 echo 'Suppression de l ancienne version'
                 sh 'docker rm -f projet-devops-container || true'
                 echo 'Lancement de la nouvelle version'
-                sh 'docker run -d --name projet-devops-container -p 8083:82 projetdevops:latest'
+                sh 'docker run -d --name projet-devops-container -p 8082:82 projetdevops:latest'
             }
         }
         }
