@@ -1,3 +1,3 @@
 FROM nginx:alpine
-COPY test.html /usr/share/nginx/html/test.html
+COPY index.html /usr/share/nginx/html/index.html
 EXPOSE 82
